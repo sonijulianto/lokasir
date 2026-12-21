@@ -1,0 +1,1 @@
+# Lokasir ProGuard rules
